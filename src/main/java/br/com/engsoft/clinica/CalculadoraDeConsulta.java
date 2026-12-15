@@ -8,7 +8,7 @@ public class CalculadoraDeConsulta {
         if (tipo == null) {
             throw new IllegalArgumentException("Tipo de consulta é obrigatório");
         }
-        return VALOR_BASE * (1 - tipo.getDesconto() / 100);
+        return VALOR_BASE * (1 - tipo.getDesconto());
     }
 
     public boolean ehGratuita(TipoConsulta tipo) {
