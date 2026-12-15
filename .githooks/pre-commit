@@ -1,0 +1,8 @@
+#!/bin/sh
+# Rotina automática: executa os testes de unidade antes de cada commit.
+echo "pre-commit: executando os testes de unidade..."
+if ! mvn -q -B test -DexcludedGroups=exemplo; then
+    echo "pre-commit: há testes falhando. Commit cancelado."
+    exit 1
+fi
+echo "pre-commit: todos os testes passaram."
