@@ -1,13 +1,13 @@
 -------------------------------------------------------------------------------
 Test set: br.com.engsoft.clinica.CalculadoraDeConsultaTest
 -------------------------------------------------------------------------------
-Tests run: 6, Failures: 2, Errors: 0, Skipped: 1, Time elapsed: 0.054 s <<< FAILURE! -- in br.com.engsoft.clinica.CalculadoraDeConsultaTest
+Tests run: 6, Failures: 2, Errors: 0, Skipped: 1, Time elapsed: 0.037 s <<< FAILURE! -- in br.com.engsoft.clinica.CalculadoraDeConsultaTest
 br.com.engsoft.clinica.CalculadoraDeConsultaTest.consultaDeRetornoEhGratuita -- Time elapsed: 0.003 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: Consulta de retorno deve ser gratuita ==> expected: <true> but was: <false>
 	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:232)
 	at br.com.engsoft.clinica.CalculadoraDeConsultaTest.consultaDeRetornoEhGratuita(CalculadoraDeConsultaTest.java:37)
 
-br.com.engsoft.clinica.CalculadoraDeConsultaTest.resumoDaConsultaDeRetorno -- Time elapsed: 0.009 s <<< FAILURE!
+br.com.engsoft.clinica.CalculadoraDeConsultaTest.resumoDaConsultaDeRetorno -- Time elapsed: 0.008 s <<< FAILURE!
 org.opentest4j.MultipleFailuresError: 
 resumo do retorno (2 failures)
 	org.opentest4j.AssertionFailedError: expected: <200.0> but was: <2.0>
