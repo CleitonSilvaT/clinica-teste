@@ -1,0 +1,23 @@
+-------------------------------------------------------------------------------
+Test set: br.com.engsoft.clinica.CalculadoraDeConsultaTest
+-------------------------------------------------------------------------------
+Tests run: 6, Failures: 2, Errors: 0, Skipped: 1, Time elapsed: 0.054 s <<< FAILURE! -- in br.com.engsoft.clinica.CalculadoraDeConsultaTest
+br.com.engsoft.clinica.CalculadoraDeConsultaTest.consultaDeRetornoEhGratuita -- Time elapsed: 0.003 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Consulta de retorno deve ser gratuita ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:232)
+	at br.com.engsoft.clinica.CalculadoraDeConsultaTest.consultaDeRetornoEhGratuita(CalculadoraDeConsultaTest.java:37)
+
+br.com.engsoft.clinica.CalculadoraDeConsultaTest.resumoDaConsultaDeRetorno -- Time elapsed: 0.009 s <<< FAILURE!
+org.opentest4j.MultipleFailuresError: 
+resumo do retorno (2 failures)
+	org.opentest4j.AssertionFailedError: expected: <200.0> but was: <2.0>
+	org.opentest4j.AssertionFailedError: expected: <0.0> but was: <198.0>
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:80)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:44)
+	at org.junit.jupiter.api.Assertions.assertAll(Assertions.java:3065)
+	at br.com.engsoft.clinica.CalculadoraDeConsultaTest.resumoDaConsultaDeRetorno(CalculadoraDeConsultaTest.java:59)
+	Suppressed: org.opentest4j.AssertionFailedError: expected: <200.0> but was: <2.0>
+		... 2 more
+	Suppressed: org.opentest4j.AssertionFailedError: expected: <0.0> but was: <198.0>
+		... 2 more
+
